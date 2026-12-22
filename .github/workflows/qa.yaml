@@ -583,7 +583,7 @@ jobs:
         with:
           cronjob_name: interop-be-ipa-certified-attributes-importer
           k8s_namespace: ${{ vars.K8S_NAMESPACE }}
-          timeout_seconds: 180
+          timeout_seconds: 240
 
       - name: Run interop-be-istat-certified-attributes-importer cronjob
         id: run_interop_be_istat_certified_attributes_importer_cronjob
@@ -592,7 +592,7 @@ jobs:
         with:
           cronjob_name: interop-be-istat-certified-attributes-importer
           k8s_namespace: ${{ vars.K8S_NAMESPACE }}
-          timeout_seconds: 180
+          timeout_seconds: 240
 
   run_java_test:
     name: Run Java Cucumber Test Suite
